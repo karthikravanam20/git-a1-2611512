@@ -1,3 +1,6 @@
-samosa 20
+samosa 30
 chicken biryani 120
 coffee 20
+dosa 50
+idli 40
+
