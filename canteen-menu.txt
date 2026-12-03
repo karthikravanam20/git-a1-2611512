@@ -5,3 +5,4 @@ dosa 50
 idli 40
 
 juice 30
+tea 15
