@@ -4,3 +4,4 @@ coffee 20
 dosa 50
 idli 40
 
+juice 30
